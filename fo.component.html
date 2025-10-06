@@ -1,0 +1,14 @@
+<table>
+    <thead>
+        <th>Név</th>
+        <th>Főváros</th>
+        <th>Népesség</th>
+    </thead>
+    <tbody>
+        <tr *ngFor="let country of orszagok">
+            <td>{{country.name}}</td>
+            <td>{{country.capital}}</td>
+            <td>{{country.pop}}</td>
+        </tr>
+    </tbody>
+</table>

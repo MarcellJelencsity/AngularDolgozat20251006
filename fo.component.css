@@ -1,0 +1,32 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+table{
+ margin: auto auto;
+ border: 1px solid black;
+ border-collapse: collapse;
+}
+
+th{
+    width: 200px;
+    text-align: left;
+    border: 1px solid black;
+    height: 30px;
+}
+tr{
+    height: 25px;
+}
+td{
+    transition: 0.3s;
+}
+
+tr:nth-child(odd){
+    background-color: rgb(204, 204, 204);
+}
+tr:nth-child(even){
+    background-color: rgb(230, 230, 230);
+}
+
+td:hover{
+    background-color: rgb(247, 247, 247);
+}
